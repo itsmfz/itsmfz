@@ -9,14 +9,14 @@
 
 I'm a computer engineer based in Los Angeles. I build applications that help people interpret live data and make decisions. My projects include a real-time scoring overlay for Android TV and a machine learning model that predicts player performance.
 
-<picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/mix-phone.svg"><img src="docs/assets/mix.svg" alt="Source mix across seven public repositories. Java 37 files, TypeScript 20, Python 16, JavaScript 3, HTML 2 and CSS 2." width="100%"></picture>
+<picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/mix-phone.svg"><img src="docs/assets/mix.svg" alt="Source mix across 3 projects. Java 37, TypeScript 20, Python 12, JavaScript 3, HTML 2, CSS 2." width="100%"></picture>
 
 <details>
-<summary>How I counted the 80 files</summary>
+<summary>How I counted the 76 files</summary>
 
-Each mark represents one file. This is a snapshot of seven public projects on December 14, 2026. TypeScript includes TSX. I counted the six language groups shown, including tests and excluding bundled libraries, forks and this profile. Each file has the same weight, regardless of length.
+Each mark represents one file. This is a snapshot of 3 projects on December 14, 2026. TypeScript includes TSX and JavaScript includes JSX. I counted the six language groups shown, including tests and excluding bundled libraries, forks and this profile. Each file has the same weight, regardless of length.
 
-[Fantasy Scorebug](https://github.com/itsmfz/fantasy-scorebug) · [FPL Analytics](https://github.com/itsmfz/fpl-analytics) · [OpenTicker](https://github.com/itsmfz/openticker) · [Graph search](https://github.com/itsmfz/CSCI561) · [Block chaining](https://github.com/itsmfz/Project-2-Symmetric-Key-Encryption) · [Searchable encryption](https://github.com/itsmfz/Project-3-Searchable-Encryption) · [Proof of work](https://github.com/itsmfz/Proj_4)
+[Fantasy Scorebug](https://github.com/itsmfz/fantasy-scorebug) · [FPL Analytics](https://github.com/itsmfz/fpl-analytics) · [OpenTicker](https://github.com/itsmfz/openticker)
 
 </details>
 
@@ -78,7 +78,7 @@ The climb from 8 to 10 is legal, but earns no momentum. The last climb costs 4 a
 
 **You made it.** Dropping from 8 to 5 banks 3 units. That's exactly enough to climb 6 units to 11 with your usual allowance of 3. The final climb to 14 takes just the regular allowance.
 
-This is why the [search algorithm](https://github.com/itsmfz/CSCI561/blob/main/HW1/homework.py) tracks momentum as well as location. Two paths to the same place can leave you with different moves available.
+This is why a graph search tracks momentum as well as location. Two paths to the same place can leave you with different moves available.
 
 </details>
 
