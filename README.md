@@ -10,10 +10,10 @@
 
 I'm a computer engineer based in Los Angeles. I build applications that help people interpret live data and make decisions. My projects include a real-time scoring overlay for Android TV and a machine learning model that predicts player performance.
 
-<picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/mix-phone.svg"><img src="docs/assets/mix.svg" alt="Source mix across 4 projects. Java 37, TypeScript 20, Swift 18, Python 16, JavaScript 3, HTML 2, CSS 2." width="100%"></picture>
+<picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/mix-phone.svg"><img src="docs/assets/mix.svg" alt="Source mix across 4 projects. Java 37, TypeScript 20, Swift 18, Python 12, JavaScript 3, HTML 2, CSS 2." width="100%"></picture>
 
 <details>
-<summary>How I counted the 98 files</summary>
+<summary>How I counted the 94 files</summary>
 
 Each mark represents one file. This is a snapshot of 4 projects on December 14, 2026. TypeScript includes TSX and JavaScript includes JSX. I counted the seven language groups shown, including tests and excluding bundled libraries, forks and this profile. Each file has the same weight, regardless of length.
 
