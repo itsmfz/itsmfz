@@ -1,6 +1,7 @@
 <img src="docs/assets/banner.svg" alt="Mohammed Fawwaaz · Computer engineer based in Los Angeles" width="100%">
 
 <p align="center">
+  <a href="https://itsmfz.github.io/itsmfz/"><b>Portfolio</b></a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/mfawwaaz/"><b>LinkedIn</b></a> &nbsp; / &nbsp;
   <a href="#on-the-record">Projects</a> &nbsp; / &nbsp;
   <a href="#bonus-track">Play a puzzle</a> &nbsp; / &nbsp;
@@ -9,14 +10,14 @@
 
 I'm a computer engineer based in Los Angeles. I build applications that help people interpret live data and make decisions. My projects include a real-time scoring overlay for Android TV and a machine learning model that predicts player performance.
 
-<picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/mix-phone.svg"><img src="docs/assets/mix.svg" alt="Source mix across 3 projects. Java 37, TypeScript 20, Python 12, JavaScript 3, HTML 2, CSS 2." width="100%"></picture>
+<picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/mix-phone.svg"><img src="docs/assets/mix.svg" alt="Source mix across 4 projects. Java 37, TypeScript 20, Swift 18, Python 16, JavaScript 3, HTML 2, CSS 2." width="100%"></picture>
 
 <details>
-<summary>How I counted the 76 files</summary>
+<summary>How I counted the 98 files</summary>
 
-Each mark represents one file. This is a snapshot of 3 projects on December 14, 2026. TypeScript includes TSX and JavaScript includes JSX. I counted the six language groups shown, including tests and excluding bundled libraries, forks and this profile. Each file has the same weight, regardless of length.
+Each mark represents one file. This is a snapshot of 4 projects on December 14, 2026. TypeScript includes TSX and JavaScript includes JSX. I counted the seven language groups shown, including tests and excluding bundled libraries, forks and this profile. Each file has the same weight, regardless of length.
 
-[Fantasy Scorebug](https://github.com/itsmfz/fantasy-scorebug) · [FPL Analytics](https://github.com/itsmfz/fpl-analytics) · [OpenTicker](https://github.com/itsmfz/openticker)
+[Fantasy Scorebug](https://github.com/itsmfz/fantasy-scorebug) · [FPL Analytics](https://github.com/itsmfz/fpl-analytics) · [OpenTicker](https://github.com/itsmfz/openticker) · [Chess Openings](https://github.com/itsmfz/chess-openings-macos)
 
 </details>
 
@@ -59,6 +60,12 @@ In this fitted model, a player's average minutes over the previous three gamewee
 **How much jargon does one number need?** In Pro mode, type `AAPL EQ`. Switch to Simple mode and the same sample data comes with an explanation of what the price means relative to earnings.
 
 [Run OpenTicker](https://github.com/itsmfz/openticker#quick-start) · [User manual](https://github.com/itsmfz/openticker/blob/main/MANUAL.md) · [Renderer](https://github.com/itsmfz/openticker/blob/main/terminal.html)
+
+### Chess Openings Trainer
+
+[![Chess Openings Trainer for macOS](docs/chess.svg)](https://github.com/itsmfz/chess-openings-macos)
+
+Study the Italian Game, Queen’s Gambit and English Opening in SwiftUI. Replay each line from memory and revisit missed moves with [spaced repetition](https://github.com/itsmfz/chess-openings-macos/blob/main/ChessOpeningsTrainer/Models/SpacedRepetition.swift).
 
 ## Bonus track
 
