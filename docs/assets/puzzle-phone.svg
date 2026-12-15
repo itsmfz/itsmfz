@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="308" viewBox="0 0 600 308" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Route challenge</title>
+<desc id="desc">A goes from 8 to 10 to 14. B goes from 8 to 5 to 11 to 14.</desc>
+<rect x="0" y="0" width="600" height="308" rx="18" fill="#181715" />
+<text x="300" y="38" font-size="22" font-weight="700" letter-spacing="0.6" fill="#f6efdf" font-family="Consolas, Courier New, monospace" text-anchor="middle">04  /  GRAPH SEARCH</text>
+<path d="M63 166L174 90H426L537 166" stroke="#c4b4ff" stroke-width="5" fill="none" /><path d="M63 166L174 244H426L537 166" stroke="#d2fa67" stroke-width="5" fill="none" /><circle cx="63" cy="166" r="31" fill="#f6efdf" /><text x="63" y="176" font-size="31" font-weight="800" letter-spacing="0" fill="#181715" text-anchor="middle">8</text>
+<circle cx="300" cy="90" r="31" fill="#c4b4ff" /><text x="300" y="100" font-size="31" font-weight="800" letter-spacing="0" fill="#181715" text-anchor="middle">10</text>
+<circle cx="198" cy="244" r="31" fill="#d2fa67" /><text x="198" y="254" font-size="31" font-weight="800" letter-spacing="0" fill="#181715" text-anchor="middle">5</text>
+<circle cx="402" cy="244" r="31" fill="#d2fa67" /><text x="402" y="254" font-size="31" font-weight="800" letter-spacing="0" fill="#181715" text-anchor="middle">11</text>
+<circle cx="537" cy="166" r="31" fill="#f6efdf" /><text x="537" y="176" font-size="31" font-weight="800" letter-spacing="0" fill="#181715" text-anchor="middle">14</text>
+<text x="63" y="119" font-size="21" font-weight="700" letter-spacing="0" fill="#f6efdf" font-family="Consolas, Courier New, monospace" text-anchor="middle">START</text>
+<text x="537" y="119" font-size="21" font-weight="700" letter-spacing="0" fill="#f6efdf" font-family="Consolas, Courier New, monospace" text-anchor="middle">FINISH</text>
+<text x="198" y="77" font-size="26" font-weight="700" letter-spacing="0" fill="#c4b4ff" font-family="Consolas, Courier New, monospace" text-anchor="middle">A</text>
+<text x="300" y="226" font-size="26" font-weight="700" letter-spacing="0" fill="#d2fa67" font-family="Consolas, Courier New, monospace" text-anchor="middle">B</text>
+</svg>

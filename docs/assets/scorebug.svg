@@ -4,7 +4,7 @@
 <rect x="0" y="0" width="1200" height="248" rx="18" fill="#ff5733" />
 <rect x="40" y="33" width="63" height="37" rx="19" fill="#181715" /><text x="72" y="60" font-size="24" font-weight="700" letter-spacing="0" fill="#ff5733" font-family="Consolas, Courier New, monospace" text-anchor="middle">01</text>
 <text x="123" y="59" font-size="22" font-weight="700" letter-spacing="1" fill="#181715" font-family="Consolas, Courier New, monospace" >TV OVERLAY</text>
-<text x="38" y="141" font-size="61" font-weight="800" letter-spacing="-2.8" fill="#181715" >Fantasy Scorebug</text>
+<text x="38" y="141" font-size="56" font-weight="800" letter-spacing="-2.8" fill="#181715" >Fantasy Scorebug</text>
 <text x="42" y="205" font-size="27" font-weight="600" letter-spacing="-0.4" fill="#181715" >Java   /   Android TV   /   Fire TV</text>
 <path d="M603 28V220" stroke="#181715" stroke-width="1.5" fill="none" stroke-dasharray="4 6" opacity=".52"/><text x="645" y="54" font-size="22" font-weight="700" letter-spacing="0.8" fill="#181715" font-family="Consolas, Courier New, monospace" >42 TESTS  /  7 CLASSES</text>
 <text x="645" y="99" font-size="25" font-weight="600" letter-spacing="-0.4" fill="#181715" >Providers</text>

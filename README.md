@@ -4,12 +4,12 @@
   <a href="https://www.linkedin.com/in/mfawwaaz/"><b>LinkedIn</b></a> &nbsp; / &nbsp;
   <a href="#on-the-record">Projects</a> &nbsp; / &nbsp;
   <a href="#bonus-track">Play a puzzle</a> &nbsp; / &nbsp;
-  <a href="https://github.com/itsmfz?tab=repositories">All repositories ↗</a>
+  <a href="https://github.com/itsmfz?tab=repositories">Repos</a>
 </p>
 
-I'm Fawwaaz. I like football, DJing and building tools I'd use myself. My idea of a good Sunday project is figuring out how to check my fantasy score without taking my eyes off the game.
+I'm Fawwaaz. I like football, DJing and building tools I'd use myself. I built a TV overlay so I could follow my fantasy matchup without looking down at my phone.
 
-<img src="docs/assets/mix.svg" alt="Source mix across seven public repositories. Java 37 files, TypeScript 20, Python 16, JavaScript 3, HTML 2 and CSS 2." width="100%">
+<picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/mix-phone.svg"><img src="docs/assets/mix.svg" alt="Source mix across seven public repositories. Java 37 files, TypeScript 20, Python 16, JavaScript 3, HTML 2 and CSS 2." width="100%"></picture>
 
 <details>
 <summary>How I counted the 80 files</summary>
@@ -22,7 +22,7 @@ Each mark represents one file. This is a snapshot of seven public projects on De
 
 ## On the record
 
-<a href="https://github.com/itsmfz/fantasy-scorebug"><img src="docs/assets/scorebug.svg" width="100%" alt="Fantasy Scorebug · Android TV and Fire TV. 42 tests across 7 classes. Providers 16, play feed 13, scoring 5, UI and model 8."></a>
+<a href="https://github.com/itsmfz/fantasy-scorebug"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/scorebug-phone.svg"><img src="docs/assets/scorebug.svg" width="100%" alt="Fantasy Scorebug · Android TV and Fire TV. 42 tests across 7 classes. Providers 16, play feed 13, scoring 5, UI and model 8."></picture></a>
 
 **What happens if you turn on the TV at halftime?** The overlay takes the first score as its starting point. You see the current matchup immediately, and only new plays trigger alerts.
 
@@ -39,7 +39,7 @@ Enter <code>demo</code> as the username to try it without a league. The [play mo
 
 <br>
 
-<a href="https://github.com/itsmfz/fpl-analytics"><img src="docs/assets/fpl.svg" width="100%" alt="FPL Analytics · Top XGBoost feature importances in the saved model. Recent minutes 13.8%, value 7.1%, form 7.0%."></a>
+<a href="https://github.com/itsmfz/fpl-analytics"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/fpl-phone.svg"><img src="docs/assets/fpl.svg" width="100%" alt="FPL Analytics · Top XGBoost feature importances in the saved model. Recent minutes 13.8%, value 7.1%, form 7.0%."></picture></a>
 
 **Who makes the cut with £100m to spend?** XGBoost estimates points. A separate optimizer picks 15 players, fills every position and limits the squad to three players per club.
 
@@ -54,7 +54,7 @@ In this fitted model, a player's average minutes over the previous three gamewee
 
 <br>
 
-<a href="https://github.com/itsmfz/openticker"><img src="docs/assets/ticker.svg" width="100%" alt="OpenTicker · The simulated AAPL P/E ratio of 34.8 appears as Price Score in Simple mode."></a>
+<a href="https://github.com/itsmfz/openticker"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/ticker-phone.svg"><img src="docs/assets/ticker.svg" width="100%" alt="OpenTicker · The simulated AAPL P/E ratio of 34.8 appears as Price Score in Simple mode."></picture></a>
 
 **How much jargon does one number need?** In Pro mode, type `AAPL EQ`. Switch to Simple mode and the same sample data comes with an explanation of what the price means relative to earnings.
 
@@ -64,7 +64,7 @@ In this fitted model, a player's average minutes over the previous three gamewee
 
 **Which route gets you to the finish?** The numbers are heights. You can climb **3 units per move**. Descending stores up to **4 units of momentum**. Stored momentum raises your climbing limit. Each unit you climb spends one unit of momentum until it runs out. Start with none.
 
-<img src="docs/assets/puzzle.svg" alt="Route A goes from 8 to 10 to 14. Route B goes from 8 to 5 to 11 to 14." width="100%">
+<picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/puzzle-phone.svg"><img src="docs/assets/puzzle.svg" alt="Route A goes from 8 to 10 to 14. Route B goes from 8 to 5 to 11 to 14." width="100%"></picture>
 
 <details>
 <summary><b>A</b> &nbsp; The two-move route</summary>
