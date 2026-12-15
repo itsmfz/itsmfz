@@ -8,16 +8,16 @@
   <a href="https://github.com/itsmfz?tab=repositories">Repos</a>
 </p>
 
-I'm a computer engineer based in Los Angeles. I build applications that help people interpret live data and make decisions. My projects include a real-time scoring overlay for Android TV and a machine learning model that predicts player performance.
+I'm a computer engineer based in Los Angeles. I build real-time applications, predictive models and embedded systems. My work ranges from tracking live scores on Android TV to turning laser scans into measurable cross sections.
 
-<picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/mix-phone.svg"><img src="docs/assets/mix.svg" alt="Source mix across 4 projects. Java 37, TypeScript 20, Swift 18, Python 12, JavaScript 3, HTML 2, CSS 2." width="100%"></picture>
+<picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/mix-phone.svg"><img src="docs/assets/mix.svg" alt="Source mix across 8 projects. JavaScript 63, Java 37, Python 21, TypeScript 20, Swift 18, HTML 3, CSS 3." width="100%"></picture>
 
 <details>
-<summary>How I counted the 94 files</summary>
+<summary>How I counted the 165 files</summary>
 
-Each mark represents one file. This is a snapshot of 4 projects on December 14, 2026. TypeScript includes TSX and JavaScript includes JSX. I counted the seven language groups shown, including tests and excluding bundled libraries, forks and this profile. Each file has the same weight, regardless of length.
+Each mark represents one file. This is a snapshot of 8 projects on December 14, 2026. TypeScript includes TSX and JavaScript includes JSX. I counted the seven language groups shown, including tests and excluding bundled libraries, forks and this profile. Each file has the same weight, regardless of length.
 
-[Fantasy Scorebug](https://github.com/itsmfz/fantasy-scorebug) · [FPL Analytics](https://github.com/itsmfz/fpl-analytics) · [OpenTicker](https://github.com/itsmfz/openticker) · [Chess Openings](https://github.com/itsmfz/chess-openings-macos)
+[Fantasy Scorebug](https://github.com/itsmfz/fantasy-scorebug) · [FPL Analytics](https://github.com/itsmfz/fpl-analytics) · [OpenTicker](https://github.com/itsmfz/openticker) · [Chess Openings](https://github.com/itsmfz/chess-openings-macos) · [World Cup 2026](https://github.com/itsmfz/worldcup2026) · [UltraSense](https://github.com/itsmfz/UltraSense) · [Point Cloud](https://github.com/itsmfz/PointCloud) · [LiDAR](https://github.com/itsmfz/LiDAR)
 
 </details>
 
@@ -66,6 +66,25 @@ In this fitted model, a player's average minutes over the previous three gamewee
 [![Chess Openings Trainer for macOS](docs/chess.svg)](https://github.com/itsmfz/chess-openings-macos)
 
 Study the Italian Game, Queen’s Gambit and English Opening in SwiftUI. Replay each line from memory and revisit missed moves with [spaced repetition](https://github.com/itsmfz/chess-openings-macos/blob/main/ChessOpeningsTrainer/Models/SpacedRepetition.swift).
+
+### Simulation and sensor systems
+
+[![World Cup 2026 tournament simulator](docs/world.svg)](https://github.com/itsmfz/worldcup2026)
+
+Change a squad, run a [Monte Carlo simulation](https://github.com/itsmfz/worldcup2026/blob/master/server/engine/monte-carlo.js) and follow the results from 72 group matches through a 32-team knockout bracket.
+
+| Project | Engineering focus | Explore |
+| --- | --- | --- |
+| [UltraSense](https://github.com/itsmfz/UltraSense) | Detect changes in water level between one-second samples using a Raspberry Pi and an ultrasonic sensor. | [Capture loop](https://github.com/itsmfz/UltraSense/blob/main/algo.py) |
+| [LiDAR Capture](https://github.com/itsmfz/LiDAR) | Record a laser sweep alongside motion readings. | [Sample data](https://github.com/itsmfz/LiDAR/tree/main/Data) |
+| [Point Cloud](https://github.com/itsmfz/PointCloud) | Interpolate scan readings and construct a polygon from cross sections. | [Processing stages](https://github.com/itsmfz/PointCloud/tree/main/Code) |
+
+<details>
+<summary>View the polygon generated from a laser scan</summary>
+
+![Point Cloud output](https://raw.githubusercontent.com/itsmfz/PointCloud/main/polygon_plot.png)
+
+</details>
 
 ## Bonus track
 
