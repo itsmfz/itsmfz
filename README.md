@@ -7,7 +7,7 @@
   <a href="https://github.com/itsmfz?tab=repositories">Repos</a>
 </p>
 
-I'm Fawwaaz. I like football, DJing and building tools I'd use myself. I built a TV overlay so I could follow my fantasy matchup without looking down at my phone.
+I'm a computer engineer based in Los Angeles. I build applications that help people interpret live data and make decisions. My projects include a real-time scoring overlay for Android TV and a machine learning model that predicts player performance.
 
 <picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/itsmfz/itsmfz/main/docs/assets/mix-phone.svg"><img src="docs/assets/mix.svg" alt="Source mix across seven public repositories. Java 37 files, TypeScript 20, Python 16, JavaScript 3, HTML 2 and CSS 2." width="100%"></picture>
 
