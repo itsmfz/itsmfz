@@ -1,37 +1,87 @@
-<p align="center">
-  <img src="docs/assets/banner.svg" alt="Mohammed Fawwaaz — Computer engineer   /   Los Angeles · Java · Python · TypeScript" width="100%">
-</p>
-
-<p align="center"><strong>I build software for watching games, picking a squad and exploring data on the desktop.</strong></p>
+<img src="docs/assets/banner.svg" alt="Mohammed Fawwaaz · Computer engineer based in Los Angeles" width="100%">
 
 <p align="center">
-  <a href="https://github.com/itsmfz/fantasy-scorebug">Fantasy Scorebug</a> &nbsp;·&nbsp; <a href="https://github.com/itsmfz/fpl-analytics">FPL Analytics</a> &nbsp;·&nbsp; <a href="https://github.com/itsmfz/openticker">OpenTicker</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mfawwaaz/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/mfawwaaz/"><b>LinkedIn</b></a> &nbsp; / &nbsp;
+  <a href="#on-the-record">Projects</a> &nbsp; / &nbsp;
+  <a href="#bonus-track">Play a puzzle</a> &nbsp; / &nbsp;
+  <a href="https://github.com/itsmfz?tab=repositories">All repositories ↗</a>
 </p>
+
+I'm Fawwaaz. I like football, DJing and building tools I'd use myself. My idea of a good Sunday project is figuring out how to check my fantasy score without taking my eyes off the game.
+
+<img src="docs/assets/mix.svg" alt="Source mix across seven public repositories. Java 37 files, TypeScript 20, Python 16, JavaScript 3, HTML 2 and CSS 2." width="100%">
+
+<details>
+<summary>How I counted the 80 files</summary>
+
+Each mark represents one file. This is a snapshot of seven public projects on December 14, 2026. TypeScript includes TSX. I counted the six language groups shown, including tests and excluding bundled libraries, forks and this profile. Each file has the same weight, regardless of length.
+
+[Fantasy Scorebug](https://github.com/itsmfz/fantasy-scorebug) · [FPL Analytics](https://github.com/itsmfz/fpl-analytics) · [OpenTicker](https://github.com/itsmfz/openticker) · [Graph search](https://github.com/itsmfz/CSCI561) · [Block chaining](https://github.com/itsmfz/Project-2-Symmetric-Key-Encryption) · [Searchable encryption](https://github.com/itsmfz/Project-3-Searchable-Encryption) · [Proof of work](https://github.com/itsmfz/Proj_4)
+
+</details>
+
+## On the record
+
+<a href="https://github.com/itsmfz/fantasy-scorebug"><img src="docs/assets/scorebug.svg" width="100%" alt="Fantasy Scorebug · Android TV and Fire TV. 42 tests across 7 classes. Providers 16, play feed 13, scoring 5, UI and model 8."></a>
+
+**What happens if you turn on the TV at halftime?** The overlay takes the first score as its starting point. You see the current matchup immediately, and only new plays trigger alerts.
+
+[Download the APK](https://github.com/itsmfz/fantasy-scorebug/releases/latest) · [Architecture](https://github.com/itsmfz/fantasy-scorebug/blob/main/docs/ARCHITECTURE.md) · [Browse the tests](https://github.com/itsmfz/fantasy-scorebug/tree/main/app/src/test/java/com/fantasyoverlay/tv)
+
+<details>
+<summary>See the overlay in demo mode</summary>
+
+<img src="https://raw.githubusercontent.com/itsmfz/fantasy-scorebug/main/docs/assets/scorebug-live.png" alt="Fantasy matchup, starters and a scoring alert over a football broadcast in demo mode" width="100%">
+
+Enter <code>demo</code> as the username to try it without a league. The [play monitor](https://github.com/itsmfz/fantasy-scorebug/blob/main/app/src/main/java/com/fantasyoverlay/tv/plays/PlayMonitor.java) skips ambiguous player matches so the wrong starter doesn't get the credit.
+
+</details>
+
+<br>
+
+<a href="https://github.com/itsmfz/fpl-analytics"><img src="docs/assets/fpl.svg" width="100%" alt="FPL Analytics · Top XGBoost feature importances in the saved model. Recent minutes 13.8%, value 7.1%, form 7.0%."></a>
+
+**Who makes the cut with £100m to spend?** XGBoost estimates points. A separate optimizer picks 15 players, fills every position and limits the squad to three players per club.
+
+[Explore the project](https://github.com/itsmfz/fpl-analytics) · [Model inputs](https://github.com/itsmfz/fpl-analytics/blob/main/backend/models/feature_importance.json) · [Squad optimizer](https://github.com/itsmfz/fpl-analytics/blob/main/backend/models/optimizer.py)
+
+<details>
+<summary>Why do minutes rank above form?</summary>
+
+In this fitted model, a player's average minutes over the previous three gameweeks had the largest feature importance. A regular starter gets more opportunities to earn points, but this chart alone can't establish why the model favored that input. The percentages measure how the model uses its inputs. They don't measure prediction accuracy.
+
+</details>
+
+<br>
+
+<a href="https://github.com/itsmfz/openticker"><img src="docs/assets/ticker.svg" width="100%" alt="OpenTicker · The simulated AAPL P/E ratio of 34.8 appears as Price Score in Simple mode."></a>
+
+**How much jargon does one number need?** In Pro mode, type `AAPL EQ`. Switch to Simple mode and the same sample data comes with an explanation of what the price means relative to earnings.
+
+[Run OpenTicker](https://github.com/itsmfz/openticker#quick-start) · [User manual](https://github.com/itsmfz/openticker/blob/main/MANUAL.md) · [Renderer](https://github.com/itsmfz/openticker/blob/main/terminal.html)
+
+## Bonus track
+
+**Which route gets you to the finish?** The numbers are heights. You can climb **3 units per move**. Descending stores up to **4 units of momentum**. Stored momentum raises your climbing limit. Each unit you climb spends one unit of momentum until it runs out. Start with none.
+
+<img src="docs/assets/puzzle.svg" alt="Route A goes from 8 to 10 to 14. Route B goes from 8 to 5 to 11 to 14." width="100%">
+
+<details>
+<summary><b>A</b> &nbsp; The two-move route</summary>
+
+The climb from 8 to 10 is legal, but earns no momentum. The last climb costs 4 and you only have 3. Try the lower route.
+
+</details>
+
+<details>
+<summary><b>B</b> &nbsp; The route with a descent</summary>
+
+**You made it.** Dropping from 8 to 5 banks 3 units. That's exactly enough to climb 6 units to 11 with your usual allowance of 3. The final climb to 14 takes just the regular allowance.
+
+This is why the [search algorithm](https://github.com/itsmfz/CSCI561/blob/main/HW1/homework.py) tracks momentum as well as location. Two paths to the same place can leave you with different moves available.
+
+</details>
 
 ---
 
-## Selected projects
-
-### [Fantasy Scorebug](https://github.com/itsmfz/fantasy-scorebug) &nbsp; · &nbsp; Android TV and Fire TV
-
-I wanted to follow my fantasy matchup without leaving the game. Scorebug floats a live Sleeper scoreboard over the broadcast and brings up an alert when a starter scores.
-
-<a href="https://github.com/itsmfz/fantasy-scorebug"><img src="https://raw.githubusercontent.com/itsmfz/fantasy-scorebug/main/docs/assets/scorebug-live.png" alt="Fantasy Scorebug in demo mode, showing matchup scores, starters and a scoring alert" width="100%"></a>
-
-[Download the APK](https://github.com/itsmfz/fantasy-scorebug/releases/latest) · [How the overlay works](https://github.com/itsmfz/fantasy-scorebug/blob/main/docs/ARCHITECTURE.md) · [Tests for duplicate alerts](https://github.com/itsmfz/fantasy-scorebug/blob/main/app/src/test/java/com/fantasyoverlay/tv/plays/PlayMonitorTest.java)
-
-### [FPL Analytics](https://github.com/itsmfz/fpl-analytics) &nbsp; · &nbsp; Python and TypeScript
-
-Which 15 players fit a £100m budget? I use XGBoost to estimate gameweek points and a constrained optimizer to build the squad. A React dashboard shows fixtures, form and player comparisons.
-
-[Prediction model](https://github.com/itsmfz/fpl-analytics/blob/main/backend/models/train.py) · [Squad optimizer](https://github.com/itsmfz/fpl-analytics/blob/main/backend/models/optimizer.py)
-
-### [OpenTicker](https://github.com/itsmfz/openticker) &nbsp; · &nbsp; Electron and React
-
-A desktop terminal with two views of the same simulated market. Switch from a dense command-driven workspace to plain-language explanations while exploring a portfolio.
-
-[Explore the interface](https://github.com/itsmfz/openticker/blob/main/MANUAL.md)
-
----
-
-[LinkedIn](https://www.linkedin.com/in/mfawwaaz/) · [X](https://twitter.com/Itsmfawwaaz) · [All public repositories](https://github.com/itsmfz?tab=repositories)
+<p align="center"><b>Mohammed Fawwaaz</b> &nbsp; / &nbsp; Los Angeles &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/mfawwaaz/">LinkedIn</a> &nbsp; / &nbsp; <a href="https://twitter.com/Itsmfawwaaz">X</a></p>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="248" viewBox="0 0 1200 248" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">FPL Analytics</title>
+<desc id="desc">Three largest feature importances in the saved XGBoost model. Recent minutes 13.8%, value 7.1%, form 7.0%.</desc>
+<rect x="0" y="0" width="1200" height="248" rx="18" fill="#d2fa67" />
+<rect x="40" y="33" width="63" height="37" rx="19" fill="#181715" /><text x="72" y="60" font-size="24" font-weight="700" letter-spacing="0" fill="#d2fa67" font-family="Consolas, Courier New, monospace" text-anchor="middle">02</text>
+<text x="123" y="59" font-size="22" font-weight="700" letter-spacing="1" fill="#181715" font-family="Consolas, Courier New, monospace" >SQUAD OPTIMIZER</text>
+<text x="38" y="141" font-size="61" font-weight="800" letter-spacing="-2.8" fill="#181715" >FPL Analytics</text>
+<text x="42" y="205" font-size="27" font-weight="600" letter-spacing="-0.4" fill="#181715" >Python   /   XGBoost   /   React</text>
+<path d="M603 28V220" stroke="#181715" stroke-width="1.5" fill="none" stroke-dasharray="4 6" opacity=".52"/><text x="645" y="54" font-size="22" font-weight="700" letter-spacing="0.8" fill="#181715" font-family="Consolas, Courier New, monospace" >TOP MODEL INPUTS</text>
+<text x="645" y="104" font-size="25" font-weight="600" letter-spacing="-0.4" fill="#181715" >Minutes¹</text>
+<rect x="775" y="85" width="263" height="22" rx="3" fill="#181715" opacity=".14"/><rect x="775" y="85" width="242.51" height="22" rx="3" fill="#181715" /><text x="1146" y="105" font-size="25" font-weight="700" letter-spacing="0" fill="#181715" font-family="Consolas, Courier New, monospace" text-anchor="end">13.8%</text>
+<text x="645" y="144" font-size="25" font-weight="600" letter-spacing="-0.4" fill="#181715" >Value</text>
+<rect x="775" y="125" width="263" height="22" rx="3" fill="#181715" opacity=".14"/><rect x="775" y="125" width="125.04" height="22" rx="3" fill="#181715" /><text x="1146" y="145" font-size="25" font-weight="700" letter-spacing="0" fill="#181715" font-family="Consolas, Courier New, monospace" text-anchor="end">7.1%</text>
+<text x="645" y="184" font-size="25" font-weight="600" letter-spacing="-0.4" fill="#181715" >Form</text>
+<rect x="775" y="165" width="263" height="22" rx="3" fill="#181715" opacity=".14"/><rect x="775" y="165" width="123.27" height="22" rx="3" fill="#181715" /><text x="1146" y="185" font-size="25" font-weight="700" letter-spacing="0" fill="#181715" font-family="Consolas, Courier New, monospace" text-anchor="end">7.0%</text>
+<text x="645" y="223" font-size="21" font-weight="500" letter-spacing="-0.35" fill="#181715" >¹ Rolling average over three gameweeks</text>
+<path d="M1146 52l21 -21m-21 0h21v21" stroke="#181715" stroke-width="4" fill="none" /></svg>

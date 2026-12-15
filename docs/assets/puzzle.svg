@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Which route reaches the finish?</title>
+<desc id="desc">Start at height 8. Route A goes to 10 and then 14. Route B goes to 5, then 11 and then 14.</desc>
+<rect x="0" y="0" width="1200" height="284" rx="18" fill="#181715" />
+<text x="42" y="42" font-size="22" font-weight="700" letter-spacing="1" fill="#f6efdf" font-family="Consolas, Courier New, monospace" >04  /  GRAPH SEARCH</text>
+<path d="M103 144L290 70H924L1097 144" stroke="#c4b4ff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M103 144L290 214H924L1097 144" stroke="#d2fa67" stroke-width="5" fill="none" stroke-linejoin="round"/><circle cx="103" cy="144" r="32" fill="#f6efdf" /><text x="103" y="154" font-size="31" font-weight="800" letter-spacing="0" fill="#181715" text-anchor="middle">8</text>
+<circle cx="429" cy="70" r="32" fill="#c4b4ff" /><text x="429" y="80" font-size="31" font-weight="800" letter-spacing="0" fill="#181715" text-anchor="middle">10</text>
+<circle cx="429" cy="214" r="32" fill="#d2fa67" /><text x="429" y="224" font-size="31" font-weight="800" letter-spacing="0" fill="#181715" text-anchor="middle">5</text>
+<circle cx="769" cy="214" r="32" fill="#d2fa67" /><text x="769" y="224" font-size="31" font-weight="800" letter-spacing="0" fill="#181715" text-anchor="middle">11</text>
+<circle cx="1097" cy="144" r="32" fill="#f6efdf" /><text x="1097" y="154" font-size="31" font-weight="800" letter-spacing="0" fill="#181715" text-anchor="middle">14</text>
+<text x="103" y="213" font-size="23" font-weight="700" letter-spacing="1" fill="#f6efdf" font-family="Consolas, Courier New, monospace" text-anchor="middle">START</text>
+<text x="1097" y="213" font-size="23" font-weight="700" letter-spacing="1" fill="#f6efdf" font-family="Consolas, Courier New, monospace" text-anchor="middle">FINISH</text>
+<text x="212" y="77" font-size="24" font-weight="700" letter-spacing="1" fill="#c4b4ff" font-family="Consolas, Courier New, monospace" >A</text>
+<text x="212" y="226" font-size="24" font-weight="700" letter-spacing="1" fill="#d2fa67" font-family="Consolas, Courier New, monospace" >B</text>
+</svg>
